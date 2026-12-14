@@ -1,0 +1,338 @@
+{
+  "sigma0.1_s42": {
+    "ch0": {
+      "wmmse_zf": 11.666145324707031,
+      "wmmse_best_restart": 11.666146278381348,
+      "scan_zf": 11.666145821243159,
+      "scan_restart": 11.666146134954195,
+      "opt_lower_bound": 11.666146278381348,
+      "attained_by": "restart",
+      "headroom_zf": 9.5367431640625e-07,
+      "restart_beats_scan": true
+    },
+    "ch1": {
+      "wmmse_zf": 7.832401275634766,
+      "wmmse_best_restart": 8.054781913757324,
+      "scan_zf": 7.83240225177075,
+      "scan_restart": 8.054781675064707,
+      "opt_lower_bound": 8.054781913757324,
+      "attained_by": "restart",
+      "headroom_zf": 0.2223806381225586,
+      "restart_beats_scan": true
+    },
+    "ch2": {
+      "wmmse_zf": 9.97869873046875,
+      "wmmse_best_restart": 9.978700637817383,
+      "scan_zf": 9.978698718452065,
+      "scan_restart": 9.978699407645163,
+      "opt_lower_bound": 9.978700637817383,
+      "attained_by": "restart",
+      "headroom_zf": 1.9073486328125e-06,
+      "restart_beats_scan": true
+    },
+    "ch3": {
+      "wmmse_zf": 7.541015625,
+      "wmmse_best_restart": 7.541017532348633,
+      "scan_zf": 7.541016396291193,
+      "scan_restart": 7.541017175326317,
+      "opt_lower_bound": 7.541017532348633,
+      "attained_by": "restart",
+      "headroom_zf": 1.9073486328125e-06,
+      "restart_beats_scan": true
+    }
+  },
+  "sigma0.1_s123": {
+    "ch0": {
+      "wmmse_zf": 9.321834564208984,
+      "wmmse_best_restart": 9.321836471557617,
+      "scan_zf": 9.321835341924567,
+      "scan_restart": 9.321836588078934,
+      "opt_lower_bound": 9.321836588078934,
+      "attained_by": "scan(restart)",
+      "headroom_zf": 2.023869949852042e-06,
+      "restart_beats_scan": false
+    },
+    "ch1": {
+      "wmmse_zf": 11.113788604736328,
+      "wmmse_best_restart": 11.113789558410645,
+      "scan_zf": 11.11378788103339,
+      "scan_restart": 11.113788614492211,
+      "opt_lower_bound": 11.113789558410645,
+      "attained_by": "restart",
+      "headroom_zf": 9.5367431640625e-07,
+      "restart_beats_scan": true
+    },
+    "ch2": {
+      "wmmse_zf": 8.819355964660645,
+      "wmmse_best_restart": 8.92399787902832,
+      "scan_zf": 8.819358304512035,
+      "scan_restart": 8.92399625023037,
+      "opt_lower_bound": 8.92399787902832,
+      "attained_by": "restart",
+      "headroom_zf": 0.10464191436767578,
+      "restart_beats_scan": true
+    },
+    "ch3": {
+      "wmmse_zf": 10.568638801574707,
+      "wmmse_best_restart": 10.56864070892334,
+      "scan_zf": 10.568638303606626,
+      "scan_restart": 10.568641101023836,
+      "opt_lower_bound": 10.568641101023836,
+      "attained_by": "scan(restart)",
+      "headroom_zf": 2.2994491288841346e-06,
+      "restart_beats_scan": false
+    }
+  },
+  "sigma0.1_s789": {
+    "ch0": {
+      "wmmse_zf": 10.621476173400879,
+      "wmmse_best_restart": 10.671257019042969,
+      "scan_zf": 10.621476540583826,
+      "scan_restart": 10.67125669128258,
+      "opt_lower_bound": 10.671257019042969,
+      "attained_by": "restart",
+      "headroom_zf": 0.049780845642089844,
+      "restart_beats_scan": true
+    },
+    "ch1": {
+      "wmmse_zf": 8.921382904052734,
+      "wmmse_best_restart": 9.346144676208496,
+      "scan_zf": 8.921383130527232,
+      "scan_restart": 9.346142357922169,
+      "opt_lower_bound": 9.346144676208496,
+      "attained_by": "restart",
+      "headroom_zf": 0.4247617721557617,
+      "restart_beats_scan": true
+    },
+    "ch2": {
+      "wmmse_zf": 10.386808395385742,
+      "wmmse_best_restart": 10.386808395385742,
+      "scan_zf": 10.38680778582603,
+      "scan_restart": 10.38680778582603,
+      "opt_lower_bound": 10.386808395385742,
+      "attained_by": "restart",
+      "headroom_zf": 0.0,
+      "restart_beats_scan": true
+    },
+    "ch3": {
+      "wmmse_zf": 11.07115364074707,
+      "wmmse_best_restart": 11.07115364074707,
+      "scan_zf": 11.071154922191756,
+      "scan_restart": 11.071154922191756,
+      "opt_lower_bound": 11.071154922191756,
+      "attained_by": "scan(restart)",
+      "headroom_zf": 1.281444685474753e-06,
+      "restart_beats_scan": false
+    }
+  },
+  "sigma0.1_s1111": {
+    "ch0": {
+      "wmmse_zf": 10.620414733886719,
+      "wmmse_best_restart": 10.620416641235352,
+      "scan_zf": 10.620414424041659,
+      "scan_restart": 10.620416319322826,
+      "opt_lower_bound": 10.620416641235352,
+      "attained_by": "restart",
+      "headroom_zf": 1.9073486328125e-06,
+      "restart_beats_scan": true
+    },
+    "ch1": {
+      "wmmse_zf": 10.41878604888916,
+      "wmmse_best_restart": 10.418787956237793,
+      "scan_zf": 10.418786041368774,
+      "scan_restart": 10.418786993945188,
+      "opt_lower_bound": 10.418787956237793,
+      "attained_by": "restart",
+      "headroom_zf": 1.9073486328125e-06,
+      "restart_beats_scan": true
+    },
+    "ch2": {
+      "wmmse_zf": 8.221694946289062,
+      "wmmse_best_restart": 8.221695899963379,
+      "scan_zf": 8.221695684156428,
+      "scan_restart": 8.221695256578196,
+      "opt_lower_bound": 8.221695899963379,
+      "attained_by": "restart",
+      "headroom_zf": 9.5367431640625e-07,
+      "restart_beats_scan": true
+    },
+    "ch3": {
+      "wmmse_zf": 10.30825424194336,
+      "wmmse_best_restart": 10.30825424194336,
+      "scan_zf": 10.308253248669935,
+      "scan_restart": 10.308253248669935,
+      "opt_lower_bound": 10.30825424194336,
+      "attained_by": "restart",
+      "headroom_zf": 0.0,
+      "restart_beats_scan": true
+    }
+  },
+  "sigma0.01_s42": {
+    "ch0": {
+      "wmmse_zf": 22.68509864807129,
+      "wmmse_best_restart": 22.68509864807129,
+      "scan_zf": 22.68510791077242,
+      "scan_restart": 22.68510791077242,
+      "opt_lower_bound": 22.68510791077242,
+      "attained_by": "scan(restart)",
+      "headroom_zf": 9.262701130552387e-06,
+      "restart_beats_scan": false
+    },
+    "ch1": {
+      "wmmse_zf": 16.316730499267578,
+      "wmmse_best_restart": 16.673187255859375,
+      "scan_zf": 16.316728239578943,
+      "scan_restart": 16.673188982562174,
+      "opt_lower_bound": 16.673188982562174,
+      "attained_by": "scan(restart)",
+      "headroom_zf": 0.3564584832945954,
+      "restart_beats_scan": false
+    },
+    "ch2": {
+      "wmmse_zf": 18.64388656616211,
+      "wmmse_best_restart": 19.318391799926758,
+      "scan_zf": 18.643894396867832,
+      "scan_restart": 19.31838281564452,
+      "opt_lower_bound": 19.318391799926758,
+      "attained_by": "restart",
+      "headroom_zf": 0.6745052337646484,
+      "restart_beats_scan": true
+    },
+    "ch3": {
+      "wmmse_zf": 16.501941680908203,
+      "wmmse_best_restart": 16.501941680908203,
+      "scan_zf": 16.501940567495087,
+      "scan_restart": 16.501940567495087,
+      "opt_lower_bound": 16.501941680908203,
+      "attained_by": "restart",
+      "headroom_zf": 0.0,
+      "restart_beats_scan": true
+    }
+  },
+  "sigma0.01_s123": {
+    "ch0": {
+      "wmmse_zf": 18.553129196166992,
+      "wmmse_best_restart": 18.553131103515625,
+      "scan_zf": 18.553125540284107,
+      "scan_restart": 18.553125929684246,
+      "opt_lower_bound": 18.553131103515625,
+      "attained_by": "restart",
+      "headroom_zf": 1.9073486328125e-06,
+      "restart_beats_scan": true
+    },
+    "ch1": {
+      "wmmse_zf": 20.68006134033203,
+      "wmmse_best_restart": 20.680068969726562,
+      "scan_zf": 20.680063258316654,
+      "scan_restart": 20.68006276771588,
+      "opt_lower_bound": 20.680068969726562,
+      "attained_by": "restart",
+      "headroom_zf": 7.62939453125e-06,
+      "restart_beats_scan": true
+    },
+    "ch2": {
+      "wmmse_zf": 15.351154327392578,
+      "wmmse_best_restart": 17.442882537841797,
+      "scan_zf": 15.351152590026878,
+      "scan_restart": 17.442886066375088,
+      "opt_lower_bound": 17.442886066375088,
+      "attained_by": "scan(restart)",
+      "headroom_zf": 2.09173173898251,
+      "restart_beats_scan": false
+    },
+    "ch3": {
+      "wmmse_zf": 19.118228912353516,
+      "wmmse_best_restart": 20.088821411132812,
+      "scan_zf": 19.118223634386197,
+      "scan_restart": 20.088826277563996,
+      "opt_lower_bound": 20.088826277563996,
+      "attained_by": "scan(restart)",
+      "headroom_zf": 0.9705973652104802,
+      "restart_beats_scan": false
+    }
+  },
+  "sigma0.01_s789": {
+    "ch0": {
+      "wmmse_zf": 22.07232666015625,
+      "wmmse_best_restart": 22.07232666015625,
+      "scan_zf": 22.072324670139015,
+      "scan_restart": 22.072324670139015,
+      "opt_lower_bound": 22.07232666015625,
+      "attained_by": "restart",
+      "headroom_zf": 0.0,
+      "restart_beats_scan": true
+    },
+    "ch1": {
+      "wmmse_zf": 16.7757568359375,
+      "wmmse_best_restart": 18.51874542236328,
+      "scan_zf": 16.77575876458843,
+      "scan_restart": 18.51875169495713,
+      "opt_lower_bound": 18.51875169495713,
+      "attained_by": "scan(restart)",
+      "headroom_zf": 1.7429948590196283,
+      "restart_beats_scan": false
+    },
+    "ch2": {
+      "wmmse_zf": 19.756853103637695,
+      "wmmse_best_restart": 19.756858825683594,
+      "scan_zf": 19.756856389258466,
+      "scan_restart": 19.756855229796837,
+      "opt_lower_bound": 19.756858825683594,
+      "attained_by": "restart",
+      "headroom_zf": 5.7220458984375e-06,
+      "restart_beats_scan": true
+    },
+    "ch3": {
+      "wmmse_zf": 20.66730499267578,
+      "wmmse_best_restart": 20.66730499267578,
+      "scan_zf": 20.667290488192023,
+      "scan_restart": 20.667290488192023,
+      "opt_lower_bound": 20.66730499267578,
+      "attained_by": "restart",
+      "headroom_zf": 0.0,
+      "restart_beats_scan": true
+    }
+  },
+  "sigma0.01_s1111": {
+    "ch0": {
+      "wmmse_zf": 20.973630905151367,
+      "wmmse_best_restart": 20.973630905151367,
+      "scan_zf": 20.973630936474255,
+      "scan_restart": 20.973630936474255,
+      "opt_lower_bound": 20.973630936474255,
+      "attained_by": "scan(restart)",
+      "headroom_zf": 3.1322887394935606e-08,
+      "restart_beats_scan": false
+    },
+    "ch1": {
+      "wmmse_zf": 22.18158721923828,
+      "wmmse_best_restart": 22.18159294128418,
+      "scan_zf": 22.181583164262676,
+      "scan_restart": 22.181582640032627,
+      "opt_lower_bound": 22.18159294128418,
+      "attained_by": "restart",
+      "headroom_zf": 5.7220458984375e-06,
+      "restart_beats_scan": true
+    },
+    "ch2": {
+      "wmmse_zf": 18.063770294189453,
+      "wmmse_best_restart": 18.06377410888672,
+      "scan_zf": 18.06376925826553,
+      "scan_restart": 18.063769778317727,
+      "opt_lower_bound": 18.06377410888672,
+      "attained_by": "restart",
+      "headroom_zf": 3.814697265625e-06,
+      "restart_beats_scan": true
+    },
+    "ch3": {
+      "wmmse_zf": 19.74178123474121,
+      "wmmse_best_restart": 19.74179458618164,
+      "scan_zf": 19.74178157051676,
+      "scan_restart": 19.741780653042987,
+      "opt_lower_bound": 19.74179458618164,
+      "attained_by": "restart",
+      "headroom_zf": 1.33514404296875e-05,
+      "restart_beats_scan": true
+    }
+  }
+}

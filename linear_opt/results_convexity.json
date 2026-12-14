@@ -1,0 +1,65 @@
+{
+  "M4_K2": {
+    "M": 4,
+    "K": 2,
+    "radial_points": 27,
+    "radial_violations": 21,
+    "worst_excess": 0.014723571888807907,
+    "midpoint_pairs": 32,
+    "midpoint_violations": 1
+  },
+  "M8_K2": {
+    "M": 8,
+    "K": 2,
+    "radial_points": 27,
+    "radial_violations": 21,
+    "worst_excess": 0.001399068145219829,
+    "midpoint_pairs": 36,
+    "midpoint_violations": 0
+  },
+  "M16_K2": {
+    "M": 16,
+    "K": 2,
+    "radial_points": 27,
+    "radial_violations": 18,
+    "worst_excess": 0.0003198225695399057,
+    "midpoint_pairs": 36,
+    "midpoint_violations": 0
+  },
+  "M4_K3": {
+    "M": 4,
+    "K": 3,
+    "radial_points": 27,
+    "radial_violations": 12,
+    "worst_excess": 0.07492278983597708,
+    "midpoint_pairs": 29,
+    "midpoint_violations": 1
+  },
+  "M8_K3": {
+    "M": 8,
+    "K": 3,
+    "radial_points": 27,
+    "radial_violations": 13,
+    "worst_excess": 0.007641090152057856,
+    "midpoint_pairs": 36,
+    "midpoint_violations": 0
+  },
+  "M4_K4": {
+    "M": 4,
+    "K": 4,
+    "radial_points": 27,
+    "radial_violations": 11,
+    "worst_excess": 0.08190928969941225,
+    "midpoint_pairs": 16,
+    "midpoint_violations": 1
+  },
+  "M8_K4": {
+    "M": 8,
+    "K": 4,
+    "radial_points": 27,
+    "radial_violations": 10,
+    "worst_excess": 0.03675827056967557,
+    "midpoint_pairs": 33,
+    "midpoint_violations": 0
+  }
+}
